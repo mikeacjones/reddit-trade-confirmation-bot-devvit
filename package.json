@@ -11,12 +11,12 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "@devvit/public-api": "0.15.6"
+    "@devvit/public-api": "0.15.7"
   },
   "devDependencies": {
-    "@devvit/test": "0.15.6",
+    "@devvit/test": "0.15.7",
     "@vitest/coverage-v8": "^5.1.2",
-    "devvit": "0.15.6",
+    "devvit": "0.15.7",
     "ioredis": "6.1.1",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
